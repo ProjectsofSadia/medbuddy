@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/medbuddy/static/css/main.cf9490fd.css",
+    "main.js": "/medbuddy/static/js/main.136fd5b4.js",
+    "index.html": "/medbuddy/index.html",
+    "main.cf9490fd.css.map": "/medbuddy/static/css/main.cf9490fd.css.map",
+    "main.136fd5b4.js.map": "/medbuddy/static/js/main.136fd5b4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf9490fd.css",
+    "static/js/main.136fd5b4.js"
+  ]
+}
